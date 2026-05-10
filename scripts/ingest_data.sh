@@ -1,0 +1,1 @@
+duckdb challenge.db < ../sql/database_creation.sql
