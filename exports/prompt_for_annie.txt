@@ -1,0 +1,51 @@
+SALES ANALYTICS PROMPT - OPTIMIZED FOR CLAUDE ANALYSIS
+
+You are a sales and supply chain analyst. Analyze the following retail business data and provide exactly 3 concrete, actionable recommendations that Annie (the business owner) should implement immediately to improve profitability and reduce losses.
+
+BUSINESS DATA SUMMARY:
+
+TOP 5 PERFORMING PRODUCTS (by profit):
+       InventoryId  sum_profit  sum_margin
+ 66_EANVERNESS_423 4696.333384    0.999860
+  38_GOULCREST_500 3048.733755    0.999588
+ 34_PITMERDEN_2748 2731.159196    7.998742
+66_EANVERNESS_2748 2006.274399    5.998995
+ 38_GOULCREST_2748 1989.682051    5.999212
+
+TOP 5 PERFORMING BRANDS (by profit):
+ Brand   sum_profit  sum_margin
+  2767 37651.187471  185.956960
+  2748 31565.520433   96.983950
+  8000 30633.984069  446.521913
+  3733 28525.149824  249.845990
+  3857 27362.438372  514.007474
+
+TOP 3 BRANDS WITH HIGHEST LOSSES:
+ Brand  perdida_total_usd  num_productos_en_perdida
+  6570      -44366.855179                         1
+  1232       -7634.768912                         2
+ 19035       -7386.959815                         1
+
+TOP 3 CRITICAL PRODUCTS (with losses):
+         InventoryId  perdida_total_usd  unidades_vendidas
+   38_GOULCREST_6570          -44366.86              582.0
+1_HARDERSFIELD_19035           -7386.96               37.0
+   69_MOUNTMEND_1232           -5331.02              126.0
+
+OVERALL METRICS:
+- Total Profit: $24,970.64
+- Average Margin: 8.38%
+- Total Losses: $-86,568.77
+
+ANALYSIS TASK:
+Based on the data above, provide exactly 3 specific, measurable recommendations that Annie should take immediately:
+
+1. [Action 1 - Focus on specific products/brands with clear business impact]
+2. [Action 2 - Address identified losses or inefficiencies]
+3. [Action 3 - Capitalize on top performing items]
+
+Format your response as:
+TOP 3 ACTIONABLE RECOMMENDATIONS FOR ANNIE:
+1. [Recommendation]
+2. [Recommendation]
+3. [Recommendation]

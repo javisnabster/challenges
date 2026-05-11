@@ -156,6 +156,39 @@ challenges/
 
 ---
 
+## Claude Optimization
+
+### Overview
+This solution includes an automated Claude prompt generator that creates an optimized analysis prompt from processed sales data. Instead of requiring API calls, the system generates a structured text prompt that can be used with Claude locally on Annie's computer.
+
+### How It Works
+When running `export_reports_simple.py`, after generating the 4 CSV reports, the script automatically creates an optimized prompt (`prompt_for_annie.txt`) containing:
+- **Structured Data Summary**: Top 5 products and brands with key metrics
+- **Loss Analysis**: Top 3 brands and products with significant losses
+- **Overall Metrics**: Total profit, average margin, and total losses
+- **Analysis Task**: Clear instruction asking for 3 specific, actionable recommendations
+
+### Using the Prompt
+1. Run the export script: `python3 export_reports_simple.py`
+2. Find the generated prompt: `exports/prompt_for_annie.txt`
+3. Copy the entire prompt content
+4. Paste it into Claude (web, desktop app, or Claude Code)
+5. Claude will analyze the data and return top 3 recommendations for Annie
+
+### Token Optimization
+The prompt is designed to be concise (~2K tokens input) to ensure fast processing while maintaining all critical data points needed for meaningful analysis. This makes it efficient for local Claude usage without API overhead.
+
+### Output Example
+Annie receives exactly 3 actionable recommendations formatted as:
+```
+TOP 3 ACTIONABLE RECOMMENDATIONS FOR ANNIE:
+1. [Specific action on products/brands with business impact]
+2. [Action addressing identified losses]
+3. [Action capitalizing on top performers]
+```
+
+---
+
 ## Conclusions
 
 ### What it worked Fine
