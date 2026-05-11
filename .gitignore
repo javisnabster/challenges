@@ -1,3 +1,6 @@
 venv*
 venv/*
 data/*
+
+scripts/challenge.db
+notebooks/challenge.db

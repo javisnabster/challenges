@@ -1,0 +1,1 @@
+duckdb challenge.db < ../sql/gold_analytical_revenue.sql

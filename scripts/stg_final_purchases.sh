@@ -1,0 +1,1 @@
+duckdb challenge.db < ../sql/stg_final_purchases.sql

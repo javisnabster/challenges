@@ -1,0 +1,1 @@
+duckdb challenge.db < ../sql/stg_analytical_costs.sql
